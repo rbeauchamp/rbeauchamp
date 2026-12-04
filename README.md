@@ -2,7 +2,7 @@
 
 I design and build high-assurance software and machine-checked verification tooling in **Lean 4**, pairing formal specifications, automated reasoning, and AI-assisted workflows so systems are verified before they ship.
 
-#### North Star
+#### Current Research
 
 - **[acorn](https://github.com/rbeauchamp/acorn)** (MIT): Building a formally verified, runnable continual-learning agent in Lean 4 guided by the [Alberta Plan](https://arxiv.org/abs/2208.11173v3) and Rich Sutton's Options and Knowledge (OaK) architecture. Host-kernel correspondence, exact checkpoint round-trips, and modular Layer-0/Layer-1 primitives are machine-checked in Lean 4; the full continual-learning mission theorem remains open.
 
