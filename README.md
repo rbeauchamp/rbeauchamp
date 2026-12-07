@@ -1,19 +1,18 @@
-### Principal Software Engineer | Formal Verification & High-Assurance Systems
+I build open-source verification tools and formally verified agents in **Lean 4**, using machine-checked specs to catch bugs and proof loopholes before anything runs.
 
-I design and build high-assurance software and machine-checked verification tooling in **Lean 4**, pairing formal specifications, automated reasoning, and AI-assisted workflows so systems are verified before they ship.
+### Current Research
 
-#### Current Research
+- **[Acorn](https://github.com/rbeauchamp/acorn)** (MIT): A runnable, formally verified continual-learning agent in Lean 4 learning from an unbroken stream in big worlds, guided by the [Alberta Plan](https://arxiv.org/abs/2208.11173v3) and Rich Sutton's Options and Knowledge (OaK) architecture. Host-kernel correspondence, exact checkpoint round-trips, and modular Layer-0/Layer-1 primitives are machine-checked in Lean 4; the full continual-learning mission theorem remains open.
 
-- **[Acorn](https://github.com/rbeauchamp/acorn)** (MIT): Building a formally verified, runnable continual-learning agent in Lean 4 guided by the [Alberta Plan](https://arxiv.org/abs/2208.11173v3) and Rich Sutton's Options and Knowledge (OaK) architecture. Host-kernel correspondence, exact checkpoint round-trips, and modular Layer-0/Layer-1 primitives are machine-checked in Lean 4; the full continual-learning mission theorem remains open.
+### Lean 4 Tools
 
-#### Lean 4 Verification & Specification Stack
-
-| Repository | Focus |
+| Repository | What it does |
 |---|---|
-| **[Regula](https://github.com/rbeauchamp/regula)** | Strict, self-verified Lean 4 linter and parallel/sharded kernel cone replayer with formally proved soundness and totality checks plus an isolated adversarial closed-language gate. |
-| **[Lean Intent](https://github.com/rbeauchamp/lean-intent)** | Zero-dependency Lean 4 library for intent-first specifications: adequacy proofs (`O1`–`O5`), degenerate-subject rejection, blind second-model comparison, owner confirmation tracing, and compiled IR reachability. |
-| **[lean-no-comments](https://github.com/rbeauchamp/lean-no-comments)** | Parser-backed ratcheted Lean 4 comment ban demonstrating strict TCB separation between a Lean Intent-verified pure decision core and a parallel native CLI harness. |
+| **[Regula](https://github.com/rbeauchamp/regula)** | Strict, self-verified Lean 4 linter and parallel/sharded kernel replayer that catches proof holes, unprofiled axioms, compiler-trusting shortcuts, and non-totality loopholes, with formally proved checks and an isolated adversarial gate. |
+| **[Lean Intent](https://github.com/rbeauchamp/lean-intent)** | Zero-dependency Lean 4 library for settling specifications before coding: checks spec adequacy, rejects trivial/degenerate subjects, compares a blind second reading, tracks plain-English owner sign-off, and verifies compiled IR reachability. |
+| **[lean-no-comments](https://github.com/rbeauchamp/lean-no-comments)** | Parser-backed Lean 4 comment-ban linter with downward-only ratchets for incremental day-1 adoption, separating a Lean Intent-verified pure decision core from a parallel native CLI harness. |
 
-#### Upstream Contributions
+### Upstream Contributions
 
-- Merged contributions to [leanprover/lean4#15474](https://github.com/leanprover/lean4/pull/15474) (Lake partial-target facet key resolution) and [lean-dojo/FloatLib#3](https://github.com/lean-dojo/FloatLib/pull/3) (Lean-core IEEE-754 unpacked `mul`/`div` rounding theorems).
+- [leanprover/lean4#15474](https://github.com/leanprover/lean4/pull/15474): Fixed Lake partial-target facet key resolution so package-elided, package-named, and module requests share unified build-store entries.
+- [lean-dojo/FloatLib#3](https://github.com/lean-dojo/FloatLib/pull/3): Added Lean-core IEEE-754 unpacked `mul`/`div` rounding theorems with exact nearest-even real semantics for `Float` and `Float32`.
