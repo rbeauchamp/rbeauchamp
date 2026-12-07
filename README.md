@@ -1,10 +1,12 @@
-I build open-source verification tools and formally verified agents in **Lean 4**, using machine-checked specs to catch bugs and proof loopholes before anything runs.
+Today's dominant AI paradigm trains offline on curated datasets and freezes at deployment, leaving a jagged intelligence that cannot adapt to the long tail of real-world experience. I am working on a different grand challenge: **agents that learn continually from one unbroken stream of raw experience in big worlds**, pursuing Rich Sutton's vision of **SuperIntelligence from experience** (OaK / Alberta Plan) with every algorithm and resource bound **formally verified in Lean 4**.
 
 ### Current Research
 
-- **[Acorn](https://github.com/rbeauchamp/acorn)** (MIT): A runnable, formally verified continual-learning agent in Lean 4 learning from an unbroken stream in big worlds, guided by the [Alberta Plan](https://arxiv.org/abs/2208.11173v3) and Rich Sutton's Options and Knowledge (OaK) architecture. Host-kernel correspondence, exact checkpoint round-trips, and modular Layer-0/Layer-1 primitives are machine-checked in Lean 4; the full continual-learning mission theorem remains open.
+- **[Acorn](https://github.com/rbeauchamp/acorn)** (MIT): An open-source effort to discover, implement, and coherently compose the algorithms for a runnable, formally verified continual-learning agent in Lean 4. Guided by the [Alberta Plan](https://arxiv.org/abs/2208.11173v3), the [Big World Hypothesis](https://oaklab.ai/posts/the-big-world-hypothesis.html), and [Options and Knowledge (OaK)](https://oaklab.ai/posts/the-oak-architecture.html): temporally uniform online learning, fixed memory and per-step compute, no resets, no replay buffer, and no curated datasets. Host-kernel correspondence, exact checkpoint round-trips, and modular Layer-0/Layer-1 primitives are machine-checked in Lean 4; the core continual-learning discovery problems (loss of plasticity, selective credit assignment, runtime feature discovery, closed-loop utility feedback) and full mission theorem remain open.
 
-### Lean 4 Tools
+### Lean 4 Verification Tools
+
+Pursuing verified AI with coding agents requires tooling that keeps proofs and specifications honest:
 
 | Repository | What it does |
 |---|---|
