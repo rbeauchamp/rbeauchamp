@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="332" viewBox="0 0 860 332" role="img" aria-labelledby="stack-title stack-desc">
   <title id="stack-title">Acorn Continual-Learning Research &amp; Lean 4 Verification Stack</title>
-  <desc id="stack-desc">Architecture map connecting Acorn (continual-learning agent in Lean 4) to four Lean 4 verification and explanation tools (Lean Intent, Regula, Hard to Vary, lean-no-comments) and upstream Lean 4 and FloatLib contributions.</desc>
+  <desc id="stack-desc">Architecture map connecting Acorn (continual-learning agent in Lean 4) to the three-pillar Lean 4 verification and explanation stack in lifecycle order (Lean Intent, Regula, Hard to Vary) and upstream Lean 4 and FloatLib contributions.</desc>
   <rect width="860" height="332" rx="6" fill="#0D1117"/>
   <rect x="0.5" y="0.5" width="859" height="331" rx="6" fill="none" stroke="#30363D" stroke-width="1"/>
 
@@ -11,34 +11,30 @@
   <text x="122" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#8B949E">rbeauchamp/acorn &#183; MIT &#183; OaK / Alberta Plan &#183; Big World Hypothesis</text>
   <text x="42" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8B949E">Formally verified, runnable continual-learning agent in Lean 4 (bounded memory, one stream, no resets)</text>
 
-  <line x1="430" y1="114" x2="430" y2="148" stroke="#30363D" stroke-width="1.25"/>
-  <line x1="121" y1="148" x2="739" y2="148" stroke="#30363D" stroke-width="1.25"/>
-  <line x1="121" y1="148" x2="121" y2="162" stroke="#30363D" stroke-width="1.25"/>
-  <line x1="327" y1="148" x2="327" y2="162" stroke="#30363D" stroke-width="1.25"/>
-  <line x1="533" y1="148" x2="533" y2="162" stroke="#30363D" stroke-width="1.25"/>
-  <line x1="739" y1="148" x2="739" y2="162" stroke="#30363D" stroke-width="1.25"/>
+  <line x1="430" y1="114" x2="430" y2="162" stroke="#30363D" stroke-width="1.25"/>
+  <line x1="154" y1="148" x2="706" y2="148" stroke="#30363D" stroke-width="1.25"/>
+  <line x1="154" y1="148" x2="154" y2="162" stroke="#30363D" stroke-width="1.25"/>
+  <line x1="706" y1="148" x2="706" y2="162" stroke="#30363D" stroke-width="1.25"/>
 
   <text x="24" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#8B949E">LEAN 4 VERIFICATION &amp; EXPLANATION STACK</text>
 
-  <rect x="24" y="162" width="194" height="82" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="38" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">Lean Intent</text>
-  <text x="38" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Settle specs &amp; adequacy</text>
-  <text x="38" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">before coding</text>
+  <rect x="24" y="162" width="260" height="82" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="40" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#E6EDF3">Lean Intent</text>
+  <text x="268" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8B949E">SPECIFY</text>
+  <text x="40" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Settle specs &amp; prove adequacy</text>
+  <text x="40" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">before coding</text>
 
-  <rect x="230" y="162" width="194" height="82" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="244" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">Regula</text>
-  <text x="244" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Kernel replay &amp; proved</text>
-  <text x="244" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">loophole checks</text>
+  <rect x="300" y="162" width="260" height="82" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="316" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#E6EDF3">Regula</text>
+  <text x="544" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8B949E">VERIFY</text>
+  <text x="316" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Kernel replay &amp; proved proof</text>
+  <text x="316" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">and runtime loophole checks</text>
 
-  <rect x="436" y="162" width="194" height="82" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="450" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">Hard to Vary</text>
-  <text x="450" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Formal &amp; empirical</text>
-  <text x="450" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">falsification audits</text>
-
-  <rect x="642" y="162" width="194" height="82" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="656" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">lean-no-comments</text>
-  <text x="656" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Parser-backed downward</text>
-  <text x="656" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">ratchet linter</text>
+  <rect x="576" y="162" width="260" height="82" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="592" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#E6EDF3">Hard to Vary</text>
+  <text x="820" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8B949E">FALSIFY</text>
+  <text x="592" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">Formal &amp; empirical refutation</text>
+  <text x="592" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8B949E">audits on high-stakes claims</text>
 
   <line x1="430" y1="244" x2="430" y2="266" stroke="#30363D" stroke-width="1.25"/>
   <rect x="24" y="266" width="812" height="44" rx="4" fill="#0D1117" stroke="#30363D" stroke-width="1"/>

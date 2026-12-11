@@ -2,7 +2,7 @@ Today's dominant AI paradigm trains offline on curated datasets and freezes at d
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Architecture map connecting Acorn to Lean Intent, Regula, Hard to Vary, lean-no-comments, and upstream Lean 4 contributions" src="assets/stack-light.svg">
+  <img alt="Architecture map connecting Acorn to Lean Intent, Regula, Hard to Vary, and upstream Lean 4 contributions" src="assets/stack-light.svg">
 </picture>
 
 ### Current Research
@@ -11,14 +11,13 @@ Today's dominant AI paradigm trains offline on curated datasets and freezes at d
 
 ### Lean 4 Verification & Explanation Tools
 
-Pursuing verified AI with coding agents requires tooling that keeps proofs, specifications, and diagnoses honest:
+Pursuing verified AI with coding agents requires tooling that keeps specifications, proofs, and diagnoses honest:
 
 | Repository | What it does |
 |---|---|
-| **[Regula](https://github.com/rbeauchamp/regula)** | Strict, self-verified Lean 4 linter and parallel/sharded kernel replayer that catches proof holes, unprofiled axioms, compiler-trusting shortcuts, and non-totality loopholes, with formally proved checks and an isolated adversarial gate. |
 | **[Lean Intent](https://github.com/rbeauchamp/lean-intent)** | Zero-dependency Lean 4 library for settling specifications before coding: checks spec adequacy, rejects trivial/degenerate subjects, compares a blind second reading, tracks plain-English owner sign-off, and verifies compiled IR reachability. |
+| **[Regula](https://github.com/rbeauchamp/regula)** | Strict, self-verified Lean 4 linter and parallel/sharded kernel replayer that catches proof holes, unprofiled axioms, compiler-trusting shortcuts, and non-totality loopholes, with formally proved checks and an isolated adversarial gate. |
 | **[Hard to Vary](https://github.com/rbeauchamp/hard-to-vary)** | Lean 4 and Antigravity plugin framework enforcing David Deutsch's hard-to-vary standard on mission-critical explanations across five obligations, routing between Formal Proof verification and Empirical causal/out-of-sample validation with a Lean-verified fail-closed report auditor. |
-| **[lean-no-comments](https://github.com/rbeauchamp/lean-no-comments)** | Parser-backed Lean 4 comment-ban linter with downward-only ratchets for incremental day-1 adoption, separating a Lean Intent-verified pure decision core from a parallel native CLI harness. |
 
 ### Upstream Contributions
 
