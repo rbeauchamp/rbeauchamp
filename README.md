@@ -13,11 +13,11 @@ Today's dominant AI paradigm trains offline on curated datasets and freezes at d
 
 Pursuing verified AI with coding agents requires tooling that keeps specifications, proofs, and diagnoses honest:
 
-| Repository | What it does |
-|---|---|
-| **[Lean Intent](https://github.com/rbeauchamp/lean-intent)** | Zero-dependency Lean 4 library for settling specifications before coding: checks spec adequacy, rejects trivial/degenerate subjects, compares a blind second reading, tracks plain-English owner sign-off, and verifies compiled IR reachability. |
-| **[Regula](https://github.com/rbeauchamp/regula)** | Strict, self-verified Lean 4 linter and parallel/sharded kernel replayer that catches proof holes, unprofiled axioms, compiler-trusting shortcuts, and non-totality loopholes, with formally proved checks and an isolated adversarial gate. |
-| **[Hard to Vary](https://github.com/rbeauchamp/hard-to-vary)** | Lean 4 and Antigravity plugin framework enforcing David Deutsch's hard-to-vary standard on mission-critical explanations across five obligations, routing between Formal Proof verification and Empirical causal/out-of-sample validation with a Lean-verified fail-closed report auditor. |
+| Stage | Repository | What it does |
+|---|---|---|
+| Specify | **[Lean Intent](https://github.com/rbeauchamp/lean-intent)** | Zero-dependency Lean 4 library for settling specifications before coding: checks spec adequacy, rejects trivial/degenerate subjects, compares a blind second reading, tracks plain-English owner sign-off, and verifies compiled IR reachability. |
+| Verify | **[Regula](https://github.com/rbeauchamp/regula)** | Strict, self-verified Lean 4 linter and parallel/sharded kernel replayer that catches proof holes, unprofiled axioms, compiler-trusting shortcuts, and non-totality loopholes, with formally proved checks and an isolated adversarial gate. |
+| Falsify | **[Hard to Vary](https://github.com/rbeauchamp/hard-to-vary)** | Lean 4 and Antigravity plugin framework enforcing David Deutsch's hard-to-vary standard on mission-critical explanations across five obligations, routing between Formal Proof verification and Empirical causal/out-of-sample validation with a Lean-verified fail-closed report auditor. |
 
 ### Upstream Contributions
 
